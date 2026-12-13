@@ -48,9 +48,10 @@ linkedin_username: sangwoo-shim
 # about_title: About Me
 about_profile_image: images/profile.jpg
 about_content: | # this will include new lines to allow paragraphs
-  I am a <mark>data engineer</mark> with experience in developing ETL batch pipelines based on <mark>Spark, Hadoop, and AirFlow</mark>. I started my career in 2010 by <mark>responding to malware incidents</mark> and have 8 years of experience. I also worked as an <mark>evangelist</mark> for incident prevention. I contributed to the development of an ETL pipeline for antivirus products that collected data from **25 million** active endpoints, which supported AI model training and product application. Additionally, I led the development of an automation project for discovering neglected data and ETL pipelines for the incident response team's big data platform.
-  Currently, I am responsible for the service development, operation, and maintenance of an ETL pipeline platform that collects and transforms data required for analysis and utilization in gaming services. I also believe that big data technology should be accessible to everyone, so I share methods for building and integrating these technologies on my personal blog.
-  Through defining and solving problems on my own, I have experienced **immersion and growth**. I pursue work efficiency improvements through automation of repetitive tasks and process optimization. Having started later in my career, I am determined to experience various data and technologies more intensely and aim to grow into a technical leader in the field of data engineering.
+  I am a <mark>data engineer</mark> who develops and operates data processing systems and ETL pipelines based on <mark>Spark, Hadoop, and Airflow</mark>. My experience covers planning, designing, building, developing, and operating data collection and transformation pipelines and their management platforms.
+  I started my career in incident response at AhnLab in 2010. I worked exclusively in data engineering in 2018–2020 and combined it with incident response in 2021–2023, gaining approximately three years of dedicated and three years of combined data engineering experience at AhnLab. I developed ETL pipelines processing security data collected from 25 million active endpoints and built a data processing platform for the Response Team. Since 2024, I have developed, operated, and maintained ETL pipelines and management platform components for game data analytics and utilization at NCSoft.
+  I identify bottlenecks in data processing and work processes, implement improvements, and check the results through testing and data validation. I support teammates' implementation work and handovers through integrated requirements and design documents, code reviews, examples, technical guides, and documentation for setup, operations, and troubleshooting. I also share technical knowledge and integration guides on my personal blog.
+
 content:
   # Experience Section
   - title: Experience # Title for the section
@@ -89,7 +90,7 @@ content:
           - Automation of public information collection on incident information sharing sites
           <br> <br>
 
-          ## AI Team (Feb 2018 ~ Jan 2020)
+          ## AI Team (Feb 2018 ~ Jan 2021)
           **Data Engineer / Software Deveploper** <br>
           Participating in ETL pipeline development based on Spark, Hadoop, and AirFlow
           - **70% reduction** in processing time for 15 billion behavioral data per month
@@ -175,15 +176,16 @@ content:
           ![hadoop](./images/hadoop.png)
 
       - layout: top-middle
-        title: Establishing a Basic Framework for Project Management and Progress (Making High Performers)
+        title: Establishing a Framework for Development and Analysis Projects
         caption:
           Project Leaders (2 in total) / Responsible for planning and operations
         quote: >
           <span style="font-size:125%">Aug 2022 - Sep 2022 (2 months) / Response Team</span>
-        description:
-          Methodology development and guide document creation to enhance project execution capabilities for the response team
-          - Organized step-by-step processes for service and development tasks and created 10 custom templates
-          - Used as team training materials for project management
+        description: |
+          Adapted an existing integrated requirements and design documentation approach for the Response Team's development and analysis projects
+          - Defined step-by-step procedures connecting requirements, design, implementation, and testing, with approximately 10 tailored templates
+          - Documented integrated requirements and design documents, testing criteria, and version history standards for code and deliverables
+          - Provided procedures and template usage guides as team training materials
 
           Used Skills
           <mark>Jira</mark>, <mark>Confluence</mark>, <mark>Waterfall</mark>, <mark>SW Engineering</mark>
@@ -314,7 +316,8 @@ content:
         description: | # this will include new lines to allow paragraphs
           - Integration of department work processes and creation of manuals
           - Planning standard curriculum and producing training materials for new hires’ job competencies
-          - System establishment, process application, document creation to improve development work
+          - Adapted integrated requirements and design documents and defined unit testing criteria for the Response Team
+          - Defined version history standards and project templates for code and deliverables
           - Building a Hadoop-based Spark platform and utilizing Zeppelin to analyze large-scale incident logs
 
       - layout: top-middle
@@ -323,7 +326,7 @@ content:
         description: | # this will include new lines to allow paragraphs
           - Responsible for job training and mentoring of new employees and new team members
           - Leading team studies related to big data, development, and threat intelligence
-          - Create and share construction methods and usage manuals for each system
+          - Supported teammates' implementation work through code reviews, implementation examples, and technical guides
 
       - layout: top-middle
         title: |
@@ -332,7 +335,8 @@ content:
           - Evangelist activities to prevent security incidents (about 30 reports, 50 presentations)
           - Descriptive research for threat intelligence standards and analysis methodology 
           - Technology research on open source platform technology for threat intelligence and incident response
-          - Create and share documents on how to use big data and automation platforms (about 200 technical postings)
+          - Documented setup, operations, and troubleshooting for automation and data platforms to support teammates' implementation work and handovers
+          - Shared approximately 200 technical posts, including guides on big data and automation platforms
 
   - title: Education # Title for the section
     layout: list # Type of content section (list/text)
