@@ -268,6 +268,18 @@ content:
           Used Skills
           <mark>Spark</mark>, <mark>Hadoop</mark>, <mark>AirFlow</mark>, <mark>Livy</mark>, <mark>Ambari</mark>, <mark>AWS EMR</mark>, <mark>Zeppelin</mark>, <mark>Jupyter</mark>, <mark>AWS S3</mark>, <mark>MinIO</mark>, <mark>IntelliJ</mark>, <mark>VSCode</mark>, <mark>Bitbucket</mark>, <mark>Bamboo</mark>, <mark>Artifactory</mark>, <mark>Scala</mark>, <mark>sbt</mark>, <mark>Python</mark>, <mark>Docker</mark>, <mark>Linux</mark>, <mark>Agile</mark>, <mark>SW Engineering</mark>, <mark>Test-driven (Unit Test)</mark>, <mark>Architecture</mark>, <mark>Data Modeling</mark>, <mark>Jira</mark>, <mark>Confluence</mark>
 
+  - title: Side Projects
+    layout: list
+    content:
+      - layout: top-middle
+        title: Ocean 2.0 — Personal DevOps Infrastructure
+        quote: >
+          <span style="font-size:125%">Dec 2026</span>
+        description: |
+          Rebuilt a personal GitLab, Jenkins, and Nexus environment.
+          - Verified selective migration of repository history, CI and Python package publication for a real project.
+          - Verified an isolated restore from an encrypted GitLab backup.
+
   - title: Skill # Title for the section
     layout: list # Type of content section (list/text)
     content:
