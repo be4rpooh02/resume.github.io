@@ -206,7 +206,7 @@ content:
           <mark>AirFlow</mark>, <mark>PostgreSQL</mark>, <mark>MinIO</mark>, <mark>Docker</mark>, <mark>Python</mark>
 
       - layout: top-middle
-        title: Building the Basic Research and Development Environment for the Response Team (Python, Docker, Scala)
+        title: Building the Basic Research and Development Environment for the Response Team (Ocean 1.0~1.1)
         caption:
           Project Leader and Data Engineer (1 in total) / Responsible for planning, design, implementation, development, and operations
         quote: >
@@ -276,7 +276,7 @@ content:
         quote: >
           <span style="font-size:125%">Dec 2026</span>
         description: |
-          Rebuilt a personal GitLab, Jenkins, and Nexus environment.
+          Rebuilt a personal GitLab, Jenkins, and Nexus environment based on experience with Ocean 1.0–1.1, the Response Team development environment.
           - Verified selective migration of repository history, CI and Python package publication for a real project.
           - Verified an isolated restore from an encrypted GitLab backup.
 
